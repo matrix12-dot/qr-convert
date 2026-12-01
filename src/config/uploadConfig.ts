@@ -4,7 +4,7 @@
 // ============================================================================
 export const IMGBB_API_KEY =
   (import.meta.env.VITE_IMGBB_API_KEY as string | undefined)?.trim() ||
-  'YOUR_IMGBB_API_KEY_HERE';
+  'c3bfbae6e59c3ed6c17c5460b00dfa12';
 
 export function isImgbbConfigured(): boolean {
   return (
